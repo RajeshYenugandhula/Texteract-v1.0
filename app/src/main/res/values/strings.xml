@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Texteract</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_create">Create Font</string>
+    <string name="nav_my_fonts">My Fonts</string>
+    <string name="nav_how_it_works">How It Works</string>
+    <string name="nav_help">Help</string>
+    <string name="hero_headline">Your Handwriting. Your Font.</string>
+    <string name="hero_subheading">Transform your handwriting into a digital font and create notes that feel like they were written by you.</string>
+    <string name="cta_create_font">Create My Font</string>
+    <string name="cta_download_template">Download Handwriting Template</string>
+    <string name="upload_instruction">Upload clear scans or photographs of both completed template pages. Make sure all handwritten characters are visible.</string>
+    <string name="preview_placeholder">Start typing to preview your handwriting...</string>
+    <string name="font_ready_title">Your handwriting font is ready!</string>
+    <string name="cd_texteract_logo">Texteract logo</string>
+    <string name="cd_texteract_mark">Texteract pen mark</string>
+</resources>
